@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BIBHU TDM ARENA — Independent BGMI 1v1 TDM community tournament registration. Free entry. Challenge players and prove your skills." />
+  <meta name="theme-color" content="#070709" />
+  <title>BIBHU TDM ARENA | BGMI 1v1 TDM Tournament</title>
+
+  <!-- Google Fonts: Modern esports display & readable body typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Accessibility: Skip straight to main content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="BIBHU TDM ARENA Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 2L32 8V18C32 26.2 26 32.1 18 34C10 32.1 4 26.2 4 18V8L18 2Z" stroke="#FF1E38" stroke-width="2.2" fill="#12090C" />
+            <circle cx="18" cy="18" r="6.5" stroke="#FFFFFF" stroke-width="1.8" />
+            <path d="M18 8.5V13.5M18 22.5V27.5M8.5 18H13.5M22.5 18H27.5" stroke="#FF1E38" stroke-width="2" stroke-linecap="round" />
+            <circle cx="18" cy="18" r="2" fill="#FF1E38" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">BIBHU</span>
+          <span class="brand-sub">TDM ARENA</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#tournament" class="nav-link">Tournament</a></li>
+          <li><a href="#rules" class="nav-link">Rules</a></li>
+          <li><a href="#register" class="nav-link">Register</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section" id="home" aria-labelledby="hero-heading">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="status-pill" id="hero-status-pill" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="hero-status-text">Registration Open</span>
+        </div>
+
+        <p class="hero-eyebrow">INDEPENDENT COMMUNITY BGMI TOURNAMENT</p>
+
+        <h1 class="hero-title" id="hero-heading">ENTER THE ARENA.</h1>
+
+        <p class="hero-subtitle">Challenge Players. Prove Your Skills.</p>
+
+        <div class="hero-badges" aria-label="Tournament Highlights">
+          <span class="highlight-badge highlight-badge--red" id="hero-mode-badge">1v1 TDM</span>
+          <span class="highlight-badge highlight-badge--outline" id="hero-entry-badge">FREE ENTRY</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#register" class="btn btn-primary btn-glow" id="hero-register-btn">
+            <span>Register Now</span>
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+              <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#tournament" class="btn btn-secondary">Tournament Info</a>
+        </div>
+
+        <dl class="hero-quick-stats" aria-label="Quick Overview">
+          <div class="quick-stat">
+            <dt>Game</dt>
+            <dd id="quick-game">BGMI</dd>
+          </div>
+          <div class="quick-stat">
+            <dt>Mode</dt>
+            <dd id="quick-mode">1v1 TDM</dd>
+          </div>
+          <div class="quick-stat">
+            <dt>Entry Fee</dt>
+            <dd id="quick-entry">FREE</dd>
+          </div>
+          <div class="quick-stat">
+            <dt>Registration</dt>
+            <dd id="quick-status">Open</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ==================== TOURNAMENT INFORMATION ==================== -->
+    <section class="section tournament-section" id="tournament" aria-labelledby="tournament-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">EVENT BRIEFING</span>
+          <h2 class="section-title" id="tournament-heading">Tournament Information</h2>
+          <p class="section-desc">
+            Official match details for BIBHU TDM ARENA. Dates, timings, and prize updates are announced directly to registered players.
+          </p>
+        </div>
+
+        <div class="info-grid" data-reveal>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <rect x="2" y="6" width="20" height="12" rx="4" stroke="currentColor" stroke-width="1.8" />
+                <path d="M7 10V14M5 12H9M16 11H16.01M18 13H18.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <p class="info-label">Game</p>
+            <h3 class="info-value" id="info-game">BGMI</h3>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <path d="M14.5 17.5L3 6V3H6L17.5 14.5M13 19L19 13M16 16L20 20M9.5 17.5L11 19M3 21L7 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <p class="info-label">Format</p>
+            <h3 class="info-value" id="info-format">1v1 TDM</h3>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                <path d="M12 7V17M9.5 9.5C9.5 8.4 10.6 7.5 12 7.5C13.4 7.5 14.5 8.4 14.5 9.5C14.5 10.6 13.4 11.5 12 11.5C10.6 11.5 9.5 12.4 9.5 13.5C9.5 14.6 10.6 15.5 12 15.5C13.4 15.5 14.5 14.6 14.5 13.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <p class="info-label">Entry Fee</p>
+            <h3 class="info-value accent-value" id="info-entry-fee">FREE</h3>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <path d="M6 9H4.5C3.4 9 2.5 8.1 2.5 7V5.5C2.5 4.9 2.9 4.5 3.5 4.5H6M18 9H19.5C20.6 9 21.5 8.1 21.5 7V5.5C21.5 4.9 21.1 4.5 20.5 4.5H18M6 4.5H18V10.5C18 13.8 15.3 16.5 12 16.5C8.7 16.5 6 13.8 6 10.5V4.5ZM12 16.5V20M8 20H16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <p class="info-label">Prize Pool</p>
+            <h3 class="info-value" id="info-prize-pool">Not Announced Yet</h3>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8 3V7M16 3V7M3 10H21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </div>
+            <p class="info-label">Tournament Date</p>
+            <h3 class="info-value" id="info-date">To Be Announced</h3>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                <path d="M12 7V12L15.5 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <p class="info-label">Match Timing</p>
+            <h3 class="info-value" id="info-timing">To Be Announced</h3>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <path d="M16 21V19C16 16.8 14.2 15 12 15H6C3.8 15 2 16.8 2 19V21M9 11C11.2 11 13 9.2 13 7C13 4.8 11.2 3 9 3C6.8 3 5 4.8 5 7C5 9.2 6.8 11 9 11ZM22 21V19C22 17.2 20.8 15.7 19.1 15.2M16 3.2C17.7 3.7 19 5.2 19 7C19 8.8 17.7 10.3 16 10.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <p class="info-label">Slots</p>
+            <h3 class="info-value" id="info-slots">To Be Announced</h3>
+          </article>
+
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none">
+                <path d="M9 12L11 14L15 10M21 12C21 16.97 16.97 21 12 21C7.03 21 3 16.97 3 12C3 7.03 7.03 3 12 3C16.97 3 21 7.03 21 12Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <p class="info-label">Registration</p>
+            <h3 class="info-value accent-value" id="info-reg-status">Open</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TOURNAMENT RULES ==================== -->
+    <section class="section rules-section" id="rules" aria-labelledby="rules-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">FAIR PLAY CODE</span>
+          <h2 class="section-title" id="rules-heading">Tournament Rules</h2>
+          <p class="section-desc">
+            Every participant must read and follow these rules before entering the arena.
+          </p>
+        </div>
+
+        <ol class="rules-list" id="rules-list" data-reveal>
+          <li class="rule-item">
+            <span class="rule-number" aria-hidden="true">01</span>
+            <p class="rule-text">Only registered players can participate.</p>
+          </li>
+          <li class="rule-item">
+            <span class="rule-number" aria-hidden="true">02</span>
+            <p class="rule-text">Players must provide correct BGMI IDs.</p>
+          </li>
+          <li class="rule-item">
+            <span class="rule-number" aria-hidden="true">03</span>
+            <p class="rule-text">No cheating, hacks or unfair gameplay.</p>
+          </li>
+          <li class="rule-item">
+            <span class="rule-number" aria-hidden="true">04</span>
+            <p class="rule-text">Players must follow the organizer's match instructions.</p>
+          </li>
+          <li class="rule-item">
+            <span class="rule-number" aria-hidden="true">05</span>
+            <p class="rule-text">Match disputes will be handled by the organizer.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================== 😂 FUNNY TDM RULES ==================== -->
+    <section class="section funny-rules-section" id="funny-rules" aria-labelledby="funny-rules-heading">
+      <div class="container">
+        <div class="section-header funny-rules-header" data-reveal>
+          <span class="funny-rules-pill">😂 FUNNY TDM RULES</span>
+          <h2 class="section-title funny-rules-title" id="funny-rules-heading">
+            RULES FOLLOW KARO, WARNA LOBBY MEIN MILO 😂
+          </h2>
+          <p class="section-desc">
+            Read the official unofficial 1v1 TDM lobby vibes before entering the room.
+          </p>
+        </div>
+
+        <div class="funny-rules-grid" data-reveal>
+          <article class="funny-rule-card">
+            <div class="funny-card-top">
+              <span class="funny-emoji" aria-hidden="true">🔫</span>
+              <span class="funny-badge">RULE #01</span>
+            </div>
+            <h3 class="funny-card-title">M4 is Mandatory 🔫</h3>
+            <p class="funny-card-quote">"Only use M4, warna exit karlo 😂"</p>
+          </article>
+
+          <article class="funny-rule-card">
+            <div class="funny-card-top">
+              <span class="funny-emoji" aria-hidden="true">🤣</span>
+              <span class="funny-badge">RULE #02</span>
+            </div>
+            <h3 class="funny-card-title">No Sliding for Boys 🤣</h3>
+            <p class="funny-card-quote">"No slide for boys, only girls can slide 🤣"</p>
+          </article>
+
+          <article class="funny-rule-card">
+            <div class="funny-card-top">
+              <span class="funny-emoji" aria-hidden="true">🏕️</span>
+              <span class="funny-badge">RULE #03</span>
+            </div>
+            <h3 class="funny-card-title">No Camping 🏕️</h3>
+            <p class="funny-card-quote">"No camp because it's BGMI, not a camping game 😁"</p>
+          </article>
+
+          <article class="funny-rule-card">
+            <div class="funny-card-top">
+              <span class="funny-emoji" aria-hidden="true">😂</span>
+              <span class="funny-badge">RULE #04</span>
+            </div>
+            <h3 class="funny-card-title">No Excuses 😂</h3>
+            <p class="funny-card-quote">"Lag, ping, phone heat – excuses accepted only in dreams 🤣"</p>
+          </article>
+
+          <article class="funny-rule-card">
+            <div class="funny-card-top">
+              <span class="funny-emoji" aria-hidden="true">😭</span>
+              <span class="funny-badge">RULE #05</span>
+            </div>
+            <h3 class="funny-card-title">Don't Cry After Losing 😭</h3>
+            <p class="funny-card-quote">"GG bolo aur next match ke liye practice karo 😂"</p>
+          </article>
+
+          <article class="funny-rule-card">
+            <div class="funny-card-top">
+              <span class="funny-emoji" aria-hidden="true">🤝</span>
+              <span class="funny-badge">RULE #06</span>
+            </div>
+            <h3 class="funny-card-title">Respect Your Opponent 🤝</h3>
+            <p class="funny-card-quote">"Roast gameplay, not the player. No abuse!"</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== REGISTRATION FORM ==================== -->
+    <section class="section register-section" id="register" aria-labelledby="register-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">PLAYER ENTRY</span>
+          <h2 class="section-title" id="register-heading">Register for 1v1 TDM</h2>
+          <p class="section-desc">
+            Submit your accurate BGMI profile and active WhatsApp number so the organizer can share match schedules and custom room details.
+          </p>
+        </div>
+
+        <div class="register-layout" data-reveal>
+          <aside class="register-brief" aria-label="Registration Checklist">
+            <div class="brief-card">
+              <h3 class="brief-title">Before You Submit</h3>
+              <ul class="brief-list">
+                <li>
+                  <span class="brief-bullet" aria-hidden="true"></span>
+                  <span>Entry is <strong>100% FREE</strong> for all eligible community players.</span>
+                </li>
+                <li>
+                  <span class="brief-bullet" aria-hidden="true"></span>
+                  <span>Double-check your <strong>BGMI Character ID</strong> (numeric ID from your in-game profile).</span>
+                </li>
+                <li>
+                  <span class="brief-bullet" aria-hidden="true"></span>
+                  <span>Enter an active <strong>Indian WhatsApp number</strong> (10 digits) to receive match timing updates.</span>
+                </li>
+                <li>
+                  <span class="brief-bullet" aria-hidden="true"></span>
+                  <span>Registrations are sent directly to the tournament organizer for verification.</span>
+                </li>
+              </ul>
+
+              <div class="brief-disclaimer">
+                <strong>Community Event Notice:</strong> BIBHU TDM ARENA is an independent community tournament and is not affiliated with official BGMI or KRAFTON.
+              </div>
+            </div>
+          </aside>
+
+          <div class="form-card">
+            <!-- Displayed only when registrationOpen is set to false in script.js -->
+            <div class="registration-closed-banner" id="registration-closed-banner" hidden>
+              <h3>Registration Currently Closed</h3>
+              <p>
+                New player sign-ups are paused right now. Please check back later or contact the organizer below for updates.
+              </p>
+              <a href="#contact" class="btn btn-secondary">Contact Organizer</a>
+            </div>
+
+            <form
+              id="registration-form"
+              class="registration-form"
+              action="https://formsubmit.co/bibhudatas97@gmail.com"
+              method="POST"
+              novalidate
+            >
+              <!-- FormSubmit Configuration -->
+              <input type="hidden" name="_subject" value="New BGMI TDM Registration" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_captcha" value="false" />
+
+              <!-- Honeypot Spam Protection (must stay invisible and empty for humans) -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="honey-trap">Leave this field blank</label>
+                <input
+                  type="text"
+                  id="honey-trap"
+                  name="_honey"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="full-name" class="form-label">
+                  Full Name <span class="required-star" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="Full_Name"
+                  class="form-input"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  maxlength="80"
+                  required
+                  aria-describedby="error-full-name"
+                />
+                <p class="field-error" id="error-full-name" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="bgmi-ign" class="form-label">
+                  BGMI In-Game Name <span class="required-star" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="bgmi-ign"
+                  name="BGMI_In_Game_Name"
+                  class="form-input"
+                  placeholder="Exact BGMI IGN (case-sensitive)"
+                  autocomplete="off"
+                  maxlength="40"
+                  required
+                  aria-describedby="error-bgmi-ign"
+                />
+                <p class="field-error" id="error-bgmi-ign" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="bgmi-id" class="form-label">
+                  BGMI Character ID <span class="required-star" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="bgmi-id"
+                  name="BGMI_Character_ID"
+                  class="form-input"
+                  placeholder="e.g., 51234567890"
+                  inputmode="numeric"
+                  autocomplete="off"
+                  maxlength="15"
+                  required
+                  aria-describedby="hint-bgmi-id error-bgmi-id"
+                />
+                <p class="field-hint" id="hint-bgmi-id">Numeric Character ID from your BGMI profile (6–15 digits).</p>
+                <p class="field-error" id="error-bgmi-id" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="whatsapp-number" class="form-label">
+                  WhatsApp Number <span class="required-star" aria-hidden="true">*</span>
+                </label>
+                <div class="input-prefix-wrap">
+                  <span class="input-prefix" aria-hidden="true">+91</span>
+                  <input
+                    type="tel"
+                    id="whatsapp-number"
+                    name="WhatsApp_Number"
+                    class="form-input form-input--prefixed"
+                    placeholder="10-digit Indian mobile number"
+                    inputmode="tel"
+                    autocomplete="tel-national"
+                    maxlength="16"
+                    required
+                    aria-describedby="hint-whatsapp error-whatsapp"
+                  />
+                </div>
+                <p class="field-hint" id="hint-whatsapp">Valid 10-digit Indian mobile number starting with 6, 7, 8, or 9.</p>
+                <p class="field-error" id="error-whatsapp" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="availability" class="form-label">
+                  Availability <span class="optional-tag">(Optional)</span>
+                </label>
+                <input
+                  type="text"
+                  id="availability"
+                  name="Availability"
+                  class="form-input"
+                  placeholder="e.g., Weekdays after 7 PM IST / Weekends"
+                  maxlength="120"
+                  aria-describedby="error-availability"
+                />
+                <p class="field-error" id="error-availability" role="alert"></p>
+              </div>
+
+              <!-- Submission status feedback -->
+              <div
+                class="form-status"
+                id="form-status"
+                role="status"
+                aria-live="polite"
+                hidden
+              ></div>
+
+              <button type="submit" class="btn btn-primary btn-glow btn-submit" id="submit-btn">
+                <span class="btn-spinner" aria-hidden="true"></span>
+                <span class="btn-label">Submit Registration</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-tag">ORGANIZER DESK</span>
+          <h2 class="section-title" id="contact-heading">Contact Organizer</h2>
+          <p class="section-desc">
+            Need help with registration, rule clarifications, or match scheduling? Reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-grid" data-reveal>
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                <rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8" />
+                <path d="M3 7L12 13L21 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="contact-title">Email Support</h3>
+            <p class="contact-detail" id="contact-email-text">bibhudatas97@gmail.com</p>
+            <div class="contact-actions">
+              <a
+                href="mailto:bibhudatas97@gmail.com?subject=BIBHU%20TDM%20ARENA%20Inquiry"
+                class="btn btn-primary btn-sm"
+                id="contact-email-link"
+              >
+                Send Email
+              </a>
+              <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn">
+                Copy Email
+              </button>
+            </div>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+                <path d="M21 11.5C21 16.19 16.97 20 12 20C10.35 20 8.81 19.58 7.49 18.84L3 20L4.23 16.01C3.45 14.69 3 13.15 3 11.5C3 6.81 7.03 3 12 3C16.97 3 21 6.81 21 11.5Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="contact-title">WhatsApp Contact</h3>
+            <p class="contact-detail" id="whatsapp-status-text">
+              WhatsApp link will be updated by the organizer.
+            </p>
+            <div class="contact-actions" id="whatsapp-action-container">
+              <!-- Populated dynamically when whatsappNumber is configured in script.js -->
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo">
+            <span class="brand-text">
+              <span class="brand-title">BIBHU</span>
+              <span class="brand-sub">TDM ARENA</span>
+            </span>
+          </a>
+          <p class="footer-tagline">Challenge Players. Prove Your Skills.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#tournament">Tournament</a>
+          <a href="#rules">Rules</a>
+          <a href="#register">Register</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-disclaimer">
+          Disclaimer: BIBHU TDM ARENA is an independent community tournament website and is not an official BGMI or KRAFTON website. All game names and trademarks belong to their respective owners.
+        </p>
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> BIBHU TDM ARENA. Organizer:
+          <a href="mailto:bibhudatas97@gmail.com">bibhudatas97@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
